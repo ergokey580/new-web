@@ -1,0 +1,261 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+    overflow-x: hidden;
+}
+#header{
+    width: 100%;
+    height: 20vh;
+}
+span{
+    color: darkred;
+}
+#infosaya{
+    background-color:#13160f;
+    width: 100%;
+    height: 20vh;
+    margin: auto;
+    display: flex;
+}
+#menu{
+    width:80%;
+    height: 5vh;
+    /* background-color: black; */
+    margin: auto;
+    margin-right: 25px;
+    display: flex;
+}
+.dfmenu{
+    width: 20vh;
+    color: white;
+    cursor: pointer;
+}
+nav a{
+    text-decoration: none;
+    text-transform: capitalize;
+    color: #898989;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 0 10px;
+    margin: 0 30px;
+    position: relative;
+    margin-left: 500px;
+
+}
+nav a:hover{
+    color: white;
+}
+nav a::before{
+    content: '';
+    position: absolute;
+    bottom:-10px;
+    left: 0;
+    width: 0%;
+    height: 3px;
+    background-color: darkred;
+    transition: all.5s;
+}
+nav a:hover::before{
+    width:100% ;
+
+}
+#container{
+    width:100% ;
+    height: 80vh;
+    background-color: darkred;
+    margin: auto;
+}
+#content{
+    width:100% ;
+    height: 80vh;
+    background-color: wheat;
+    display: flex;
+}
+#kotak{
+    width: 100%;
+    height: 90vh;
+    background: url(WhatsApp\ Image\ 2026-03-01\ at\ 01.06.53.jpeg)
+}
+#kotak1{
+    width: 100%;
+    height: 100vh;
+    background: #13160f;
+    display: none;
+}
+#kotak3{
+    width: 100%;
+    height: 400vh;
+    background-color: #13160f;
+    display: none;
+}
+#kotak4{
+    width: 100%;
+    height: 160vh;
+    background-color: #13160f;
+    display: none;
+}
+#peape{
+    text-align: center;
+    margin-top: 20vh;
+    color:white;
+}
+#ambasing{
+    display: flex;
+    /* background-color: brown; */
+}
+#bingkay{
+    width: 75%;
+    height: 400px;
+    background-color: #13160f;
+    margin: auto;
+    display: flex;
+}
+#bingkayp{
+    width: 100%;
+    height: 500px;
+    /* background-color: black; */
+    display: flex;
+}
+#panjang{
+    width: 70%;
+    height: 300px;
+    padding-top: 40px;
+    margin-left: 10px;
+    /* background-color: aqua; */
+}
+#panjang2{
+    width: 70%;
+    height: 400px;
+    margin-left: 20px;
+    padding-top: 100px;
+    /* background-color: aqua; */
+}
+#panjang3{
+    width: 70%;
+    height: 300px;
+    padding-top: 35px;
+    /* background-color: aqua; */
+    margin-left: 20px;
+}
+p{
+    color: white;
+}
+#kf{
+    font-size: 20px;
+    margin-left: 100px;
+    height: 30px;
+    padding-top: 43px;
+    color: white;
+
+}
+#fotogw{
+    width: 60%;
+    height: 500px;
+    margin-top: 20px;
+}
+#papa{
+    border-radius: 50%;
+    margin-left: 20px;
+}
+#pp{
+    margin-left: 150px;
+}
+#fotosenang{
+    width: 40%;
+    height: 300px;
+    background-color: white;
+    margin-left: 40px;
+    margin-top: 40px;
+}
+#fotosenang2{
+    width: 40%;
+    height: 300px;
+    background-color: white;
+    margin-left: 30px;
+    margin-top: 40px;
+}
+#pap{
+    width: 100%;
+    height: 300px;
+    padding-bottom: 200px;
+}
+#ambasing{
+    display: flex;
+    /* background-color: brown; */
+}
+#link{
+    color: white;
+    text-align: center;
+    font-size: 110px;
+    
+}
+#judol{
+    color: white;
+    text-align: center;
+}
+#link2{
+    color: white;
+    font-size: 60px;
+
+}
+h3{
+    color: white;
+}
+#panj{
+    width: 70%;
+    height: 300px;
+    margin: auto;
+}
+#link3{
+    color: white;
+    font-size: 60px;
+}
+#panj2{
+    width:70%;
+    height: 100px;
+    margin: auto;
+}
+.video{
+    width: 40%;
+    height: 300px;
+    background-color: black;
+    margin: auto;
+}
+iframe{
+    width: 100%;
+    height: 300px;
+}
+#pe{
+    color: white;
+    margin-left: 10px;
+}
+.kotakgambar{
+    width: 93%;
+    height: 450px;
+    margin: auto;
+    display: flex;
+    justify-content: space-evenly;
+}
+#tu{
+    width: 31%;
+    height: 400px;
+}
+#foto{
+    width: 100%;
+    height: 400px;
+}
+#ma{
+    text-align: center;
+}
+h1{
+    color: white;
+}
+.button{
+    width: 20%;
+    height: 5px;
+    display: flex;
+}
